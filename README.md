@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1DB954,100:00D4AA&height=200&section=header&text=Shakib%20Al%20Hasan&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=M.Sc.%20Data%20Science%20%26%20AI%20%C2%B7%20Universit%C3%A4t%20Hamburg&descSize=16&descAlignY=55" width="100%" alt="Shakib Al Hasan" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1DB954,100:00D4AA&height=200&section=header&text=Shakib%20Al%20Hasan&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=M.Sc.%20Data%20Science%20and%20AI%20%C2%B7%20Universit%C3%A4t%20Hamburg&descSize=16&descAlignY=55" width="100%" alt="Shakib Al Hasan" />
 
 **NLP · Time series forecasting · Deep learning**
 
