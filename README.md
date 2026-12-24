@@ -36,14 +36,36 @@
 
 ### Selected projects
 
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://germaninvoicechecker.streamlit.app"><img src="https://raw.githubusercontent.com/shakib2412/invoice-checker/main/docs/inbox.png" alt="An invoice that names two bank accounts, with the doubtful one marked in yellow" /></a>
+<h4>Invoice checker</h4>
+<p>Reads German e-invoices, PDFs and scans, checks sums, supplier, bank account, prices and duplicates, and leaves only the doubtful ones to a person.</p>
+<p><b>Test on 438 fictional invoices:</b> 321 of 340 correct ones passed on their own, 1 of 98 planted errors slipped through.</p>
+<p><sub>Python, DuckDB, SQL, FastAPI, Streamlit, Docker, Power BI, local LLM</sub></p>
+<p><a href="https://germaninvoicechecker.streamlit.app"><b>Live demo</b></a> (<a href="https://germaninvoicechecker.streamlit.app/?lang=de">auf Deutsch</a>) | <a href="https://github.com/shakib2412/invoice-checker"><b>Code</b></a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://hamburg-rail-delays.streamlit.app"><img src="https://raw.githubusercontent.com/shakib2412/hamburg-rail-delays/main/docs/screenshots/overview.png" alt="Dashboard with the share of late trains in Hamburg for each day of the year" /></a>
+<h4>Hamburg rail delays</h4>
+<p>Shows when, where and on which lines trains are late or cancelled at Hamburg's 57 stations, with 13 data quality checks.</p>
+<p><b>One year, 9.7 million train stops:</b> 91.5% of S-Bahn arrivals were on time, but only 54.2% of long-distance arrivals.</p>
+<p><sub>Python, DuckDB, SQL, Streamlit</sub></p>
+<p><a href="https://hamburg-rail-delays.streamlit.app"><b>Live demo</b></a> | <a href="https://github.com/shakib2412/hamburg-rail-delays"><b>Code</b></a></p>
+</td>
+</tr>
+</table>
+
+**From my Bachelor's degree**
+
 | Project | What it does | Stack |
 |---|---|---|
-| [**Suicidal ideation detection**](https://github.com/shakib2412/suicidal-ideation-detection-transformers) | Bachelor thesis. BERT compared with 9 other models (classic ML, deep learning, transformers) | Python, PyTorch, Hugging Face, scikit-learn |
-| [**Yelp big data analysis**](https://github.com/shakib2412/Yelp-Data-Visualization) | Yelp dataset analysed in PySpark, Zeppelin dashboards, and a web app with recommendations and review sentiment | PySpark, Python, Zeppelin, HTML/CSS |
-| [**Portfolio website**](https://github.com/shakib2412/shakib-al-hasan) | My personal site: [shakibalhasan.vercel.app](https://shakibalhasan.vercel.app/) | Next.js, React, Tailwind CSS |
-| [**Student information system**](https://github.com/shakib2412/student-info-system) | Student records tool with Pandas and Matplotlib reports | Python, SQLite |
+| [**Suicidal ideation detection**](https://github.com/shakib2412/suicidal-ideation-detection-transformers) | Bachelor thesis on 232,000 Reddit posts. BERT compared with 9 other models, best F1 97.63% | PyTorch, Hugging Face, scikit-learn |
+| [**Yelp big data analysis**](https://github.com/shakib2412/Yelp-Data-Visualization) | Yelp dataset analysed in PySpark, with Zeppelin dashboards and a web app for recommendations and review sentiment | PySpark, Zeppelin, HTML/CSS |
+| [**Student information system**](https://github.com/shakib2412/student-info-system) | Manages student records and courses, with Pandas and Matplotlib reports | Python, SQLite |
 | [**Soldier of Fortune**](https://github.com/shakib2412/Soldier-of-Fortune-Game) | 2D shooter game with computer-controlled enemies | Python, Pygame |
-| [**3D OpenGL puppet**](https://github.com/shakib2412/Interactive-Hierarchical-Modeling---OpenGL-Puppet) | Hierarchical 3D puppet with keyboard control and walking animation | C++, OpenGL |
+| [**3D OpenGL puppet**](https://github.com/shakib2412/Interactive-Hierarchical-Modeling---OpenGL-Puppet) | Jointed 3D puppet with keyboard control and a walking animation | C++, OpenGL |
 
 ---
 
